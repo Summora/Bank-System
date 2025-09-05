@@ -36,16 +36,12 @@ A C++ Object-Oriented Programming (OOP) project that simulates basic banking ope
 
 ## ⚙️ Installation
 ```bash
-git clone https://github.com/summora/BankSystem.git
+git clone https://github.com/summora/Bank-System.git
 cd BankSystem
 g++ src/*.cpp -I include -o bank_system
 ./bank_system
 
 
-## 📝 License
 
-This project is licensed under the [MIT License](LICENSE).
----
 
-**Feel free to contribute and enhance the project! 🚀**
 
