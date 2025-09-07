@@ -36,7 +36,7 @@ A C++ Object-Oriented Programming (OOP) project that simulates basic banking ope
 
 ## ⚙️ Installation
 ```bash
-git clone https://github.com/summora/Bank-System.git
+git clone https://github.com/Samar-ElSyyaad/Bank-System.git
 cd BankSystem
 g++ src/*.cpp -I include -o bank_system
 ./bank_system
